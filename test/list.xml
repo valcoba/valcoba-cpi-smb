@@ -1,0 +1,8 @@
+<ListFiles>
+  <file><objectName>.</objectName><type>directory</type><endOfFile>0</endOfFile><lastWriteTime>2026-12-01T08:00:00.000GMT</lastWriteTime></file>
+  <file><objectName>archive</objectName><type>directory</type><endOfFile>0</endOfFile><lastWriteTime>2026-12-01T08:00:00.000GMT</lastWriteTime></file>
+  <file><objectName>invoice_1001.xml</objectName><type>file</type><endOfFile>2048</endOfFile><lastWriteTime>2026-12-20T06:15:00.000GMT</lastWriteTime></file>
+  <file><objectName>invoice_1002.xml</objectName><type>file</type><endOfFile>7340032</endOfFile><lastWriteTime>2026-12-22T06:15:00.000GMT</lastWriteTime></file>
+  <file><objectName>invoice_1003 A&amp;B.xml</objectName><type>file</type><endOfFile>1048576</endOfFile><lastWriteTime>2026-12-21T06:15:00.000GMT</lastWriteTime></file>
+  <file><objectName>readme.txt</objectName><type>file</type><endOfFile>120</endOfFile><lastWriteTime>2026-12-23T06:15:00.000GMT</lastWriteTime></file>
+</ListFiles>
